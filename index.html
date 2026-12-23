@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>维力传感 WeiliSense｜六维力传感器、关节扭矩传感器与力控系统</title>
+  <meta name="description" content="武汉维力传感科技有限公司，研发生产六维力、扭矩、三维力、单维力与压力传感器，服务人形机器人、协作机器人与高端装备。" />
+  <meta name="theme-color" content="#d3d9e0" />
+  <link rel="icon" href="./img/favicon.png" />
+  <link rel="preload" href="./models/humanoid.glb" as="fetch" type="model/gltf-binary" crossorigin />
+  <!-- seo -->
+  <link rel="canonical" href="https://duantao74520.github.io/weilisense/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="维力传感 WeiliSense" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="维力传感 WeiliSense｜六维力传感器、关节扭矩传感器与力控系统" />
+  <meta property="og:description" content="武汉维力传感科技有限公司，研发生产六维力、扭矩、三维力、单维力与压力传感器，服务人形机器人、协作机器人与高端装备。" />
+  <meta property="og:url" content="https://duantao74520.github.io/weilisense/" />
+  <meta property="og:image" content="https://duantao74520.github.io/weilisense/share/site.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://duantao74520.github.io/weilisense/#company","name":"武汉维力传感科技有限公司","alternateName":["维力传感","WeiliSense"],"url":"https://duantao74520.github.io/weilisense/","sameAs":["https://wlznsb.tmall.com/"],"logo":"https://duantao74520.github.io/weilisense/img/logo.webp","foundingDate":"2024-12","address":{"@type":"PostalAddress","addressCountry":"CN","addressRegion":"湖北省","addressLocality":"武汉市","streetAddress":"江夏区大学园路 25 号武汉理工大学科技园 5 栋"},"contactPoint":{"@type":"ContactPoint","contactType":"sales","telephone":"+86-153-5364-1276","email":"ranjiale@wlsense.cn","availableLanguage":"zh-CN"}},{"@type":"WebSite","name":"维力传感 WeiliSense","url":"https://duantao74520.github.io/weilisense/","inLanguage":"zh-CN","publisher":{"@id":"https://duantao74520.github.io/weilisense/#company"}}]}</script>
+  <!-- /seo -->
+  <style>@view-transition{navigation:auto}</style>
+  <script type="module" crossorigin src="./assets/index-BEte0qwz.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/ui-DjdcIOTN.js">
+  <link rel="modulepreload" crossorigin href="./assets/forces-R9ArzYlK.js">
+  <link rel="stylesheet" crossorigin href="./assets/ui-dTiZ_OVe.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="bar">
+    <a class="logo" href="./"><img src="./img/logo.webp" width="654" height="180" alt="维力传感 WeiliSense" /></a>
+    <button class="menu" aria-expanded="false" aria-controls="nav"><span>菜单</span></button>
+    <nav id="nav" aria-label="主导航">
+      <div class="has-mega">
+        <a href="products/index.html" aria-expanded="false" aria-controls="mega">产品中心</a>
+        <ul class="mega" id="mega" aria-label="产品系列">
+          <li><a href="products/wl-lgra82.html"><img src="./img/menu-wl-lgra82.webp" width="480" height="330" alt="" /><b>WL-LGRA82</b><span>六维力传感器</span></a></li>
+          <li><a href="products/wl-bgjt96a.html"><img src="./img/menu-wl-bgjt96a.webp" width="480" height="330" alt="" /><b>WL-BGJT96A</b><span>扭矩传感器</span></a></li>
+          <li><a href="products/wl-3d-40.html"><img src="./img/menu-wl-3d-40.webp" width="480" height="330" alt="" /><b>WL-3D-40</b><span>三维力传感器</span></a></li>
+          <li><a href="products/wl-lgdb130a.html"><img src="./img/menu-wl-lgdb130a.webp" width="480" height="330" alt="" /><b>WL-LGDB130A</b><span>单维力传感器</span></a></li>
+          <li><a href="products/wl-bmgp50a.html"><img src="./img/menu-wl-bmgp50a.webp" width="480" height="330" alt="" /><b>WL-BMGP50A</b><span>压力传感器</span></a></li>
+          <li class="all"><a href="products/index.html">查看全部 37 款产品</a></li>
+        </ul>
+      </div>
+      <a href="applications.html">行业应用</a>
+      <a href="#selection">产品选型</a>
+      <a href="about.html">关于我们</a>
+      <a href="news.html">新闻动态</a>
+      <a href="https://wlznsb.tmall.com/" target="_blank" rel="noopener">天猫旗舰店</a>
+      <a class="cta" href="#contact">联系我们</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="tour" aria-label="人形机器人全身力觉感知方案">
+      <div class="view">
+        <img class="still" src="./img/robot-still.webp" width="1200" height="2000" alt="" fetchpriority="high" />
+        <canvas id="gl" aria-hidden="true"></canvas>
+        <div class="hero copy on">
+          <h1>高精度多维力感知<br />与力控系统</h1>
+          <p>面向人形机器人、协作机器人与高端装备，提供六维力、扭矩、三维力、单维力与压力传感器。</p>
+          <div class="row"><a class="btn" href="#products">产品中心</a><a class="btn line" href="#contact">获取方案</a></div>
+        </div>
+        <div class="body copy">
+          <h2>全身力觉感知方案</h2>
+          <p>覆盖指尖、腕部、肘部、膝部与足踝五个关键部位，为灵巧操作、柔顺控制与稳定行走提供力觉数据。</p>
+        </div>
+        <article class="stop copy">
+          <h2>指尖微型六维力传感器</h2>
+          <p class="model">WL-LGRB10</p>
+          <p class="lead">Φ10 mm 超小体积，可集成于灵巧手指端，实时感知三维力与三维力矩。</p>
+          <dl class="figs"><div><dt>三向力量程</dt><dd>20<small>N</small></dd></div><div><dt>力矩量程</dt><dd>0.3<small>N·m</small></dd></div><div><dt>外径</dt><dd>Φ10<small>mm</small></dd></div></dl>
+          <a class="more" href="products/wl-lgrb10.html">了解产品详情</a>
+        </article>
+        <article class="stop copy">
+          <h2>腕部六维力传感器</h2>
+          <p class="model">WL-LGRB45B</p>
+          <p class="lead">部署于机械臂末端与灵巧手之间，为装配、打磨与抓取提供完整的六轴力反馈。</p>
+          <dl class="figs"><div><dt>垂向量程</dt><dd>400<small>N</small></dd></div><div><dt>最高采样频率</dt><dd>50<small>kHz</small></dd></div><div><dt>过载能力</dt><dd>500<small>% F.S.</small></dd></div></dl>
+          <a class="more" href="products/wl-lgrb45b.html">了解产品详情</a>
+        </article>
+        <article class="stop copy">
+          <h2>肘部关节扭矩传感器</h2>
+          <p class="model">WL-BGJT50A</p>
+          <p class="lead">中空结构，集成于关节模组输出端，支撑关节柔顺控制与安全人机协作。</p>
+          <dl class="figs"><div><dt>额定量程</dt><dd>60<small>N·m</small></dd></div><div><dt>准确度等级</dt><dd>0.3</dd></div><div><dt>外径</dt><dd>Φ50<small>mm</small></dd></div></dl>
+          <a class="more" href="products/wl-bgjt50a.html">了解产品详情</a>
+        </article>
+        <article class="stop copy">
+          <h2>膝部关节扭矩传感器</h2>
+          <p class="model">WL-BGJT96A</p>
+          <p class="lead">杯形一体结构，满足下肢大负载关节的扭矩闭环控制需求。</p>
+          <dl class="figs"><div><dt>额定量程</dt><dd>182<small>N·m</small></dd></div><div><dt>准确度等级</dt><dd>0.3</dd></div><div><dt>外径</dt><dd>Φ96<small>mm</small></dd></div></dl>
+          <a class="more" href="products/wl-bgjt96a.html">了解产品详情</a>
+        </article>
+        <article class="stop copy">
+          <h2>足踝六维力传感器</h2>
+          <p class="model">WL-6D-38</p>
+          <p class="lead">不锈钢弹性体，为步态规划与平衡控制提供地面反力数据。</p>
+          <dl class="figs"><div><dt>垂向量程</dt><dd>2000<small>N</small></dd></div><div><dt>力矩量程</dt><dd>10<small>N·m</small></dd></div><div><dt>外径</dt><dd>Φ38<small>mm</small></dd></div></dl>
+          <a class="more" href="products/wl-6d-38.html">了解产品详情</a>
+        </article>
+
+        <button class="tag" data-side="l" tabindex="-1" aria-hidden="true"><i></i><span>微型六维力<small>WL-LGRB10</small></span></button>
+        <button class="tag" data-side="l" tabindex="-1" aria-hidden="true"><i></i><span>腕部六维力<small>WL-LGRB45B</small></span></button>
+        <button class="tag" data-side="l" tabindex="-1" aria-hidden="true"><i></i><span>肘关节扭矩<small>WL-BGJT50A</small></span></button>
+        <button class="tag" data-side="l" tabindex="-1" aria-hidden="true"><i></i><span>膝关节扭矩<small>WL-BGJT96A</small></span></button>
+        <button class="tag" data-side="l" tabindex="-1" aria-hidden="true"><i></i><span>足踝六维力<small>WL-6D-38</small></span></button>
+
+        <svg class="wires" aria-hidden="true"><path pathLength="1" /><path pathLength="1" /><path pathLength="1" /><path pathLength="1" /><path pathLength="1" /></svg>
+        <div class="kit" role="group" aria-label="机器人配套传感器">
+          <button class="card" data-i="2"><img src="./img/menu-wl-bgjt50a.webp" width="480" height="330" alt="" /><span>肘关节扭矩<b>WL-BGJT50A</b></span></button>
+          <button class="card" data-i="1"><img src="./img/menu-wl-lgrb45b.webp" width="480" height="330" alt="" /><span>腕部六维力<b>WL-LGRB45B</b></span></button>
+          <button class="card" data-i="0"><img src="./img/menu-wl-lgrb10.webp" width="480" height="330" alt="" /><span>微型六维力<b>WL-LGRB10</b></span></button>
+          <button class="card" data-i="3"><img src="./img/menu-wl-bgjt96a.webp" width="480" height="330" alt="" /><span>膝关节扭矩<b>WL-BGJT96A</b></span></button>
+          <button class="card" data-i="4"><img src="./img/menu-wl-6d-38.webp" width="480" height="330" alt="" /><span>足踝六维力<b>WL-6D-38</b></span></button>
+        </div>
+        <div class="jumps" role="group" aria-label="传感器安装部位"><button>指尖</button><button>腕部</button><button>肘部</button><button>膝部</button><button>足踝</button></div>
+        <p class="note">传感器安装位置为示意<br />力矢量为演示数据</p>
+      </div>
+    </section>
+
+    <section class="wrap products" id="products" aria-labelledby="p-h">
+      <h2 id="p-h">产品中心</h2>
+      <div class="pills" role="tablist" aria-label="产品系列"><button role="tab" id="t0" aria-controls="series-six-axis" aria-selected="true">六维力传感器</button><button role="tab" id="t1" aria-controls="series-torque" aria-selected="false" tabindex="-1">扭矩传感器</button><button role="tab" id="t2" aria-controls="series-three-axis" aria-selected="false" tabindex="-1">三维力传感器</button><button role="tab" id="t3" aria-controls="series-single-axis" aria-selected="false" tabindex="-1">单维力传感器</button><button role="tab" id="t4" aria-controls="series-pressure" aria-selected="false" tabindex="-1">压力传感器</button></div>
+      <article class="series" role="tabpanel" id="series-six-axis" aria-labelledby="t0">
+        <figure><img src="./img/render-wl-lgra82.webp" width="1500" height="1000" alt="WL-LGRA82 大量程六维力传感器" /></figure>
+        <div>
+          <p class="big">WL-LGRA82</p>
+          <h3>六维力传感器</h3>
+          <p>同步测量三个正交方向的力与力矩，外径覆盖 10 mm 至 82 mm，垂向量程覆盖 20 N 至 2000 N，提供铝合金与不锈钢材质。</p>
+          <dl class="figs"><div><dt>垂向量程</dt><dd>700<small>N</small></dd></div><div><dt>力矩量程</dt><dd>18<small>N·m</small></dd></div><div><dt>综合准度</dt><dd>0.5<small>% F.S.</small></dd></div></dl>
+          <p class="range"><b>系列型号</b><a href="products/wl-lgrb10.html">WL-LGRB10</a><a href="products/wl-lgrb30b.html">WL-LGRB30B</a><a href="products/wl-bgrb30b.html">WL-BGRB30B</a><a href="products/wl-6d-38.html">WL-6D-38</a><a href="products/wl-lgrb45b.html">WL-LGRB45B</a><a href="products/wl-bgrb45b.html">WL-BGRB45B</a><a href="products/wl-lgra46.html">WL-LGRA46</a><a href="products/wl-lgra47.html">WL-LGRA47</a><a href="products/wl-lgra50a.html">WL-LGRA50A</a><a href="products/wl-lgra52.html">WL-LGRA52</a><a href="products/wl-lgra56.html">WL-LGRA56</a><a href="products/wl-lgra57.html">WL-LGRA57</a><a href="products/wl-lgrb57.html">WL-LGRB57</a><a href="products/wl-lgra60a.html">WL-LGRA60A</a><a href="products/wl-lgra60b.html">WL-LGRA60B</a><a href="products/wl-lgra63.html">WL-LGRA63</a><a href="products/wl-lgra65.html">WL-LGRA65</a><a href="products/wl-6d-74.html">WL-6D-74</a><a href="products/wl-lgra82.html">WL-LGRA82</a></p>
+          <a class="btn" href="products/wl-lgra82.html">了解产品详情</a>
+        </div>
+      </article>
+      <article class="series" role="tabpanel" id="series-torque" aria-labelledby="t1" hidden>
+        <figure><img src="./img/render-wl-bgjt96a.webp" width="1500" height="1000" alt="WL-BGJT96A 关节扭矩传感器" loading="lazy" /></figure>
+        <div>
+          <p class="big">WL-BGJT96A</p>
+          <h3>扭矩传感器</h3>
+          <p>关节扭矩传感器量程覆盖 60 N·m 至 376 N·m，薄型与杯形结构直接测量关节输出扭矩；另有动态与静态扭矩传感器，用于传动系统与测试台架。</p>
+          <dl class="figs"><div><dt>额定量程</dt><dd>182<small>N·m</small></dd></div><div><dt>准确度等级</dt><dd>0.3</dd></div><div><dt>极限过负荷</dt><dd>150<small>% F.S.</small></dd></div></dl>
+          <p class="range"><b>系列型号</b><a href="products/wl-bgjt50a.html">WL-BGJT50A</a><a href="products/wl-bgjt54a.html">WL-BGJT54A</a><a href="products/wl-lgjt70a.html">WL-LGJT70A</a><a href="products/wl-bgjt90a.html">WL-BGJT90A</a><a href="products/wl-bgjt96a.html">WL-BGJT96A</a><a href="products/wl-bgjt110a.html">WL-BGJT110A</a><a href="products/wl-bgjt118a.html">WL-BGJT118A</a><a href="products/wl-bgdt18a.html">WL-BGDT18A</a><a href="products/wl-bgst120a.html">WL-BGST120A</a><a href="products/wl-bgst130a.html">WL-BGST130A</a></p>
+          <a class="btn" href="products/wl-bgjt96a.html">了解产品详情</a>
+        </div>
+      </article>
+      <article class="series" role="tabpanel" id="series-three-axis" aria-labelledby="t2" hidden>
+        <figure><img src="./img/render-wl-3d-40.webp" width="1500" height="1000" alt="WL-3D-40 三维力传感器" loading="lazy" /></figure>
+        <div>
+          <p class="big">WL-3D-40</p>
+          <h3>三维力传感器</h3>
+          <p>同步测量三个正交方向的力，适用于触觉检测、装配监测与科研测试。</p>
+          <p class="range"><b>系列型号</b><a href="products/wl-3d-40.html">WL-3D-40</a><a href="products/wl-3d-r96.html">WL-3D-R96</a></p>
+          <a class="btn" href="products/wl-3d-40.html">了解产品详情</a>
+        </div>
+      </article>
+      <article class="series" role="tabpanel" id="series-single-axis" aria-labelledby="t3" hidden>
+        <figure><img src="./img/render-wl-lgdb130a.webp" width="1500" height="1000" alt="WL-LGDB130A 单维力传感器" loading="lazy" /></figure>
+        <div>
+          <p class="big">WL-LGDB130A</p>
+          <h3>单维力传感器</h3>
+          <p>测量单一方向的力，量程覆盖 1 kg 至 300 kg，适用于称重计量、产线检测与过程监控。</p>
+          <dl class="figs"><div><dt>最大量程</dt><dd>50<small>kg</small></dd></div><div><dt>综合误差（最高等级）</dt><dd>±0.01<small>% F.S.</small></dd></div><div><dt>安全过载</dt><dd>120<small>% F.S.</small></dd></div></dl>
+          <p class="range"><b>系列型号</b><a href="products/wl-lgdb130a.html">WL-LGDB130A</a><a href="products/wl-lgdb122a.html">WL-LGDB122A</a><a href="products/wl-lgdb220a.html">WL-LGDB220A</a><a href="products/wl-lgfb150a.html">WL-LGFB150A</a></p>
+          <a class="btn" href="products/wl-lgdb130a.html">了解产品详情</a>
+        </div>
+      </article>
+      <article class="series" role="tabpanel" id="series-pressure" aria-labelledby="t4" hidden>
+        <figure><img src="./img/render-wl-bmgp50a.webp" width="1500" height="1000" alt="WL-BMGP50A 平膜压力传感器" loading="lazy" /></figure>
+        <div>
+          <p class="big">WL-BMGP50A</p>
+          <h3>压力传感器</h3>
+          <p>用于管路与设备的介质压力测量，提供平膜卡箍式与管路接口式两种结构。</p>
+          <p class="range"><b>系列型号</b><a href="products/wl-bmgp50a.html">WL-BMGP50A</a><a href="products/wl-tglp38a.html">WL-TGLP38A</a></p>
+          <a class="btn" href="products/wl-bmgp50a.html">了解产品详情</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="ind" id="industries" aria-labelledby="ind-h">
+      <div class="ind-imgs" aria-hidden="true"><img src="./img/app-industrial.webp" alt="" class="app-industrial on" /><img src="./img/app-medical.webp" alt="" class="app-medical" loading="lazy" /><img src="./img/app-semicon.webp" alt="" class="app-semicon" loading="lazy" /><img src="./img/app-weighing.webp" alt="" class="app-weighing" loading="lazy" /><img src="./img/app-special.webp" alt="" class="app-special" loading="lazy" /></div>
+      <div class="wrap">
+        <div class="ind-head"><h2 id="ind-h">行业应用</h2><a class="btn ghost" href="applications.html">查看应用方案</a></div>
+        <div class="ind-copy" role="tabpanel" id="i0" aria-labelledby="it0"><h3>机器人末端力控</h3><p>在精密装配、恒力打磨与柔性上下料工序中，实时反馈末端接触力，实现力位混合控制。</p></div>
+        <div class="ind-copy" role="tabpanel" id="i1" aria-labelledby="it1" hidden><h3>手术与康复设备</h3><p>为手术机器人提供器械端力反馈，为生物分析仪器提供微小力测量。</p></div>
+        <div class="ind-copy" role="tabpanel" id="i2" aria-labelledby="it2" hidden><h3>晶圆与芯片贴装</h3><p>监测拾取、贴装与压合过程中的接触力，降低器件损伤风险。</p></div>
+        <div class="ind-copy" role="tabpanel" id="i3" aria-labelledby="it3" hidden><h3>称重与物料管理</h3><p>用于智能货架、平台与产线的称重计量及结构受力分析。</p></div>
+        <div class="ind-copy" role="tabpanel" id="i4" aria-labelledby="it4" hidden><h3>工程与起重机械</h3><p>对起重设备与特种机械的关键受力部位进行在线监测。</p></div>
+        <div class="ind-tabs" role="tablist" aria-label="行业"><button role="tab" id="it0" aria-controls="i0" aria-selected="true">工业机器人</button><button role="tab" id="it1" aria-controls="i1" aria-selected="false" tabindex="-1">生物医疗</button><button role="tab" id="it2" aria-controls="i2" aria-selected="false" tabindex="-1">半导体制造</button><button role="tab" id="it3" aria-controls="i3" aria-selected="false" tabindex="-1">智能衡器</button><button role="tab" id="it4" aria-controls="i4" aria-selected="false" tabindex="-1">特种装备</button></div>
+      </div>
+    </section>
+
+    <section class="wrap selection" id="selection" aria-labelledby="sel-h">
+      <div class="sel-head">
+        <h2 id="sel-h">六维力传感器选型</h2>
+        <p>设定垂向量程与外径限制，筛选符合工况的标准型号。</p>
+      </div>
+      <form class="dials" onsubmit="return false">
+        <div><label for="need-force">垂向量程不低于</label><output id="out-force" for="need-force"></output><input type="range" id="need-force" min="0" value="4" step="1" /></div>
+        <div><label for="need-od">外径不超过</label><output id="out-od" for="need-od"></output><input type="range" id="need-od" min="0" value="5" step="1" /></div>
+        <div class="result"><p id="fit" aria-live="polite"></p><a class="btn" id="ask" href="mailto:ranjiale@wlsense.cn">提交选型需求</a></div>
+      </form>
+      <div class="table"><table id="models">
+        <thead><tr><th scope="col">型号</th><th scope="col">Fx / Fy</th><th scope="col">Fz</th><th scope="col">Mx / My / Mz</th><th scope="col">外形尺寸</th><th scope="col">过载能力</th><th scope="col">材质</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+    </section>
+
+    <!-- shop -->
+    <section class="cat shop" id="shop" aria-labelledby="shop-h"><div class="wrap">
+      <div class="cat-text"><h2 id="shop-h">天猫旗舰店</h2><p>部分标准型号已在“WL智能设备旗舰店”上架，支持线上选购。其他型号与非标定制，请联系商务经理。</p><a class="btn" href="https://wlznsb.tmall.com/" target="_blank" rel="noopener">进入店铺</a></div>
+      <ul class="tiles"><li><a href="https://detail.tmall.com/item.htm?id=1100117094953" target="_blank" rel="noopener"><img src="./img/menu-wl-lgra52.webp" width="480" height="330" alt="" loading="lazy" /><b>WL-LGRA52</b><span>Fz 200 N，Φ52 × 24 mm</span><em>去天猫购买</em></a></li><li><a href="https://detail.tmall.com/item.htm?id=1100716878798" target="_blank" rel="noopener"><img src="./img/menu-wl-lgra60b.webp" width="480" height="330" alt="" loading="lazy" /><b>WL-LGRA60B</b><span>Fz 200 N，Φ60 × 27 mm</span><em>去天猫购买</em></a></li><li><a href="https://detail.tmall.com/item.htm?id=1101837381882" target="_blank" rel="noopener"><img src="./img/menu-wl-lgra63.webp" width="480" height="330" alt="" loading="lazy" /><b>WL-LGRA63</b><span>Fz 200 N，Φ63 × 28 mm</span><em>去天猫购买</em></a></li></ul>
+    </div></section>
+    <!-- /shop -->
+
+    <section class="about" id="about" aria-labelledby="ab-h">
+      <div class="wrap">
+        <h2 id="ab-h">专注多维力传感与力控技术</h2>
+        <div class="about-text">
+          <p>武汉维力传感科技有限公司成立于 2024 年，总部位于武汉理工大学科技园，核心团队在多维力传感与力控领域拥有十年以上研发积累。</p>
+          <p>业务涵盖力传感器与力控方案，为机器人与高端装备企业提供标准产品、非标定制与系统集成服务。</p>
+          <p><a class="more" href="about.html">了解维力传感</a></p>
+        </div>
+        <dl class="facts"><div><dt>团队技术积累</dt><dd>10<small>年以上</small></dd></div><div><dt>总部场地面积</dt><dd>3000<small>㎡以上</small></dd></div><div><dt>在售产品型号</dt><dd>37<small>款</small></dd></div></dl>
+      </div>
+    </section>
+
+    <section class="wrap news" id="news" aria-labelledby="n-h">
+      <div class="news-head"><h2 id="n-h">新闻动态</h2><a class="more" href="news.html">查看全部新闻</a></div>
+      <article class="top-news"><img src="./img/news-award.webp" width="1400" height="933" alt="第八届全国创业之芯大赛总决赛颁奖现场" loading="lazy" />
+        <div><time datetime="2026-11-27">2026-11-27</time><h3><a href="https://mp.weixin.qq.com/s/W7xkeBDEGRxenu6XE45unQ" target="_blank" rel="noopener">维力传感荣获第八届全国“创业之芯”大赛总决赛二等奖</a></h3></div></article>
+      <ul>
+        <li><time datetime="2026-11-19">2026-11-19</time><h3><a href="https://mp.weixin.qq.com/s/g2PbULGV3qyuN3UWhahDCA" target="_blank" rel="noopener">入选湖北省“楚天英才计划·双创团队项目”</a></h3></li>
+        <li><time datetime="2026-08-12">2026-08-12</time><h3><a href="https://mp.weixin.qq.com/s/qI2ljrraxkIZaGrmLMYDDw" target="_blank" rel="noopener">荣获“创客中国”湖北省半决赛创业组第四名</a></h3></li>
+        <li><time datetime="2026-08-12">2026-08-12</time><h3><a href="https://mp.weixin.qq.com/s/fKq1Gh1KQfgyS1QtDSdEHA" target="_blank" rel="noopener">维力传感亮相链博会</a></h3></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap closing">
+      <div><h2>以精准力觉，赋能智能装备</h2>
+      <p>提供标准产品选型、非标定制与力控系统集成服务。</p>
+      <div class="row"><a class="btn light" href="mailto:ranjiale@wlsense.cn?subject=%E4%BA%A7%E5%93%81%E5%92%A8%E8%AF%A2">获取产品方案</a><a class="btn ghost" href="tel:15353641276">153 5364 1276</a></div></div>
+      <figure class="qr"><img src="./img/wechat-sales.webp" width="480" height="480" alt="商务合作冉经理的微信二维码" loading="lazy" /><figcaption>微信扫码咨询<br />商务合作 冉经理</figcaption></figure>
+    </div>
+    <div class="wrap foot">
+      <div><h3>产品中心</h3><a href="products/index.html#six-axis">六维力传感器</a><a href="products/index.html#torque">扭矩传感器</a><a href="products/index.html#three-axis">三维力传感器</a><a href="products/index.html#single-axis">单维力传感器</a><a href="products/index.html#pressure">压力传感器</a></div>
+      <div><h3>行业应用</h3><a href="applications.html#humanoid">人形机器人</a><a href="applications.html#industrial">工业机器人</a><a href="applications.html#medical">生物医疗</a><a href="applications.html#semiconductor">半导体制造</a><a href="applications.html#weighing">智能衡器</a><a href="applications.html#special">特种装备</a></div>
+      <div><h3>关于维力</h3><a href="about.html">公司介绍</a><a href="news.html">新闻动态</a><a href="careers.html">加入我们</a></div>
+      <div><h3>商务合作</h3><p>冉经理</p><a href="tel:15353641276">153 5364 1276</a><a href="tel:02787910886">027-87910886</a><a href="mailto:ranjiale@wlsense.cn">ranjiale@wlsense.cn</a><a href="https://wlznsb.tmall.com/" target="_blank" rel="noopener">天猫旗舰店</a></div>
+      <div class="where"><h3>公司地址</h3><p>武汉总部：武汉市江夏区大学园路 25 号武汉理工大学科技园 5 栋</p><p>北京办事处：北京市丰台区万丰路 68 号院 1104 室</p></div>
+    </div>
+    <div class="wrap legal"><p>© 2026 武汉维力传感科技有限公司</p><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">鄂ICP备2026012066号-1</a></div>
+  </footer>
+</body>
+</html>

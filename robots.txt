@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://duantao74520.github.io/weilisense/sitemap.xml
